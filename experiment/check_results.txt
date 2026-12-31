@@ -1,0 +1,21 @@
+[PASS] 1. New features do not change NS-2: the baseline trace is identical to the original
+[PASS] 2. Received power and trucks, m=0: largest difference 0.0061 dB, wrong truck status 0 of 60695
+[PASS] 3. Fading distribution, m=0: mean 1.000 (theory 1), variance 0.000 (theory 0.000)
+[PASS] 4. Cars within reach, m=0: the farthest car that was calculated is 725 m away
+[PASS] 2. Received power and trucks, m=3: largest difference 0.0062 dB, wrong truck status 0 of 168760
+[PASS] 3. Fading distribution, m=3: mean 1.000 (theory 1), variance 0.333 (theory 0.333)
+[PASS] 4. Cars within reach, m=3: the farthest car that was calculated is 1615 m away
+[PASS] 2. Received power and trucks, m=1.5: largest difference 0.0072 dB, wrong truck status 0 of 177937
+[PASS] 3. Fading distribution, m=1.5: mean 1.000 (theory 1), variance 0.666 (theory 0.667)
+[PASS] 4. Cars within reach, m=1.5: the farthest car that was calculated is 1648 m away
+[PASS] 2. Received power and trucks, m=1: largest difference 0.0081 dB, wrong truck status 0 of 217870
+[PASS] 3. Fading distribution, m=1: mean 0.999 (theory 1), variance 0.998 (theory 1.000)
+[PASS] 4. Cars within reach, m=1: the farthest car that was calculated is 1621 m away
+[PASS] 5. SNR, single packet: 119207 decisions, largest difference 0.000000 dB, wrong decisions 0, SNR without a source 0, rejected RREQs 31090
+[PASS] 5. SNR, average: 159186 decisions, largest difference 0.000001 dB, wrong decisions 0, SNR without a source 0, rejected RREQs 47826
+[PASS] 6. Metrics per flow: received 2150 of 2200, 2.0 hops, silence 2.50 s (mean of 0 and 5)
+[PASS] 7. Silence at the start and the end: no packets 109.9, stops halfway 60.0, starts halfway 59.9 s
+[PASS] 8. Packets counted by awk: awk 5500 5466, metrics.py 5500 5466
+[PASS] 9. The flows need relays: sender and receiver are never closer than 746 m, the radio range is 509 m; adding trucks moves no car
+[PASS] 10. List of simulations: 1770 simulations, no duplicates
+[PASS] 11. Repeatable: the same seed gives an identical trace, another seed gives a different one
