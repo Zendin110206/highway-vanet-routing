@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(matplotlib.get_data_path(), "fonts", "ttf")
 WIDTH, ROW, HEAD, FOOT, FPS = 960, 142, 44, 34, 8
+SLOW = 1.8                              # played slower than real time, so single packets can be followed
 SCALE = 2                               # drawn twice as large and then reduced, so the lines look smooth
 WHITE, INK, GREY, ROAD, PALE = "#ffffff", "#1f2a33", "#7a8894", "#33424e", "#e6eaee"
 TRUCK, CAR, ARRIVED, LOST = "#f2a600", "#96a2ac", "#00907a", "#c8372d"
@@ -127,7 +128,7 @@ if __name__ == "__main__":
     frames = [draw_frame(example, example["start"] + i / FPS) for i in range(1, count + 1)]
     palette = make_palette()
     frames = [f.quantize(palette=palette, dither=Image.Dither.NONE) for f in frames]
-    times = [round(1000 / FPS)] * (len(frames) - 1) + [3000]
+    times = [round(SLOW * 1000 / FPS)] * (len(frames) - 1) + [3000]
     name = os.path.join(HERE, "..", "docs", "route_demo.gif")
     frames[0].save(name, save_all=True, append_images=frames[1:], duration=times, loop=0, optimize=False)
     print("Saved: docs/route_demo.gif, %d frames, %.1f MB" % (len(frames), os.path.getsize(name) / 1e6))
