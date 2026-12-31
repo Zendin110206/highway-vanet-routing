@@ -1,0 +1,7 @@
+__pycache__/
+experiment/results_trial.csv
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
